@@ -7,4 +7,10 @@ API Mapping is nothing but mapping the results of an API Function response to an
 ## Simple API Mapping
 For easy understanding the API Mapping behavior, here we are trying to describe a Simple API Mapping process. We are trying to use a demo/testing api urls to explain this.
 
-For example, let's assume that your API Function retrieves only one single result when it is executed, and you want to create a new record in the database table with that data results (api response data). The below process explains you how to achieve this.
+For example, let's assume that your API Function retrieves only single result when it is executed, and you want to create a new record in the database table with that data results (api response data). The below process explains you how to achieve this.
+
+1. Create an [API Set](https://github.com/SuiteEngine/APIEngine/wiki/HowTo-CreateAPISet)
+   In this case create an API Set as below.
+![image](https://github.com/SuiteEngine/APIEngine/assets/10125627/81cf704a-cf64-46c2-b9f7-b9e25475d6b4)
+
+2. Create an API Function

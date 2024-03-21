@@ -11,6 +11,8 @@ For example, let's assume that your API Function retrieves only single result wh
 
 1. Create an [API Set](https://github.com/SuiteEngine/APIEngine/wiki/HowTo-CreateAPISet)
    In this case create an API Set as below.
-![image](https://github.com/SuiteEngine/APIEngine/assets/10125627/81cf704a-cf64-46c2-b9f7-b9e25475d6b4)
+![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Set.png)
 
-2. Create an API Function
+2. Create an [API Function](https://github.com/SuiteEngine/APIEngine/wiki/How-To-Create-API-Function)
+   In this case create an API Function as below.
+![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Function.png)

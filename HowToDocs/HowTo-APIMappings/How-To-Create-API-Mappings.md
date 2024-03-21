@@ -16,3 +16,14 @@ For example, let's assume that your API Function retrieves only single result wh
 2. Create an [API Function](https://github.com/SuiteEngine/APIEngine/wiki/How-To-Create-API-Function)
    In this case create an API Function as below.
 ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Function.png)
+
+   Here we used **Static Path** column value as `users/1`, which returns only the user whose id is 1.
+
+3. Click on **Execute** action to run the selected API Function, the results are generated and available on the API Message. Click **Yes** to open the 
+   API Message.
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Function_Execute.png)
+
+4. In the API Message window you can see, how the **Query Request** was formed and how the **Response** looks like in a json format.
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Message.png)
+
+5. Now we have the response data, if we want to create this response data as a table records, we need to define API Mappings for this.

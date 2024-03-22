@@ -27,11 +27,15 @@ For example, let's assume that your API Function retrieves only single result wh
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Message.png)
 
 5. Now we have the response data, if we want to create this response data as a table records, we need to define API Mappings for this.
+
 6. If the Buffer Processing Type is JSON, it determines the path structure of the response data when building the data buffer.
-7. After selecting the Buffer Processing Type as JSON, try to execute the API Function by clicking on the Execute action.
+
+7. After selecting the **Buffer Processing Type** as `JSON`, try to execute the API Function by clicking on the **Execute** action.
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Function_BufferProcessingType.png)
-8. Open the API Message and select Message Data Buffer under Related action, which will show the path structure of the response data.
+
+8. Open the API Message and select **Message Data Buffer** under **Related** action, which will show the path structure of the response data.
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Message_DataBuffer.png)
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Message_APIDataBuffer.png)
-9. To Create API Mappings for this API Function, search for your API Function, select it and select API Mappings.
+
+9. To Create API Mappings for this API Function, search for your API Function, select it and select **API Mappings**.
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Mapping.png)

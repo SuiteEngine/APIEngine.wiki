@@ -2,12 +2,12 @@
 
 This section will describe about how to create Api Mappings to an existing Api Function. If you don't know how to create an API Function, please refer [How To Create API Function](https://github.com/SuiteEngine/APIEngine/wiki/How-To-Create-API-Function).
 
-API Mapping is nothing but mapping the results of an API Function response to an existing database table within the Business Central system.
+An API Mapping defines how API response data should be used to insert or update records in a Business Central database table (both base and extension).
 
 ## Simple API Mapping
-For easy understanding the API Mapping behavior, here we are trying to describe a Simple API Mapping process. We are trying to use a demo/testing api urls to explain this.
+To understand the API Mapping behavior, we will use a API Call to https://dummyapi.online/api/users/1 which will return a response with a fictitious user.
 
-For example, let's assume that your API Function retrieves only single result when it is executed, and you want to create a new record in the database table with that data results (api response data). The below process explains you how to achieve this.
+For example, let's assume that your API Function retrieves response with only a single result when it is executed, and you want to create a new record in the database table with that data results (api response data). The below process explains you how to achieve this.
 
 1. Create an [API Set](https://github.com/SuiteEngine/APIEngine/wiki/HowTo-CreateAPISet)
    In this case create an API Set as below.
@@ -26,7 +26,7 @@ For example, let's assume that your API Function retrieves only single result wh
 4. In the API Message window you can see, how the **Query Request** was formed and how the **Response** looks like in a json format.
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Message.png)
 
-5. Now we have the response data, if we want to create this response data as a table records, we need to define API Mappings for this.
+5. Now that we have the response data, if we want to create this response data as a Business Central table record, we need to define API Mappings for this.
 
 6. If the Buffer Processing Type is JSON, it determines the path structure of the response data when building the data buffer.
 

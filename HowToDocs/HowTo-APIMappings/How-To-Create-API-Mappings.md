@@ -37,5 +37,10 @@ For example, let's assume that your API Function retrieves response with only a 
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Message_DataBuffer.png)
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Message_APIDataBuffer.png)
 
-9. To Create API Mappings for this API Function, search for your API Function, select it and select **API Mappings**.
+9. To Create API Mappings for this API Function, search for your API Function, select it and choose **API Mappings**.
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Mapping.png)
+
+10.On the API Mappings page, you need to define the mapping entries and as per your mappings, the API Engine maps the response data from the data buffer.
+11.In this case if you want to store the response data, you need to create a table for the data storage and provide that table and its fields on the respective columns on the API Mappings page.
+12.Assume that you have a table already defined and you want create entries on that table with the response data which you have received.
+13.The below is the API Mapping screen with the required columns setup defined.

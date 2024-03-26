@@ -48,3 +48,15 @@ For example, let's assume that your API Function retrieves response with only a 
 
 13.The below is the API Mapping screen with the required columns setup defined.
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Mappings.png)
+
+Definitions of the fields entered for this How-To:
+ a) **Sequence** - Allows a Source ID to map to more than one DB Field.
+ b) **Successful Root Note** - Indicates if this is the outer processing (table) Node of the Function for Successful API Calls.
+ c) **Source ID** - The Source ID of the mapping, should be unique for this function.
+ d) **Source Type** - The Type of Node this mapping represents (Element, TableNode, NormalizedNode, RecordNode, Record Node Value, External).
+ e) **Parent Source ID** - The Source ID of the Parent Node of this record.
+ f) **Table No.** - The Table Number that the value of this mapping should be recorded in.
+ g) **Table Caption** - The Table Caption that the value of this mapping should be recorded in.
+ h) **Field No.** - The Field Number of the Table that the value of this mapping should be recorded in.
+ i) **Field Caption** - The Field Caption of the Table that the value of this mapping should be recorded in.
+ j) **IsKeyField** - Indicates whether the field is (or one of) the PRIMARY keys to the Table No.

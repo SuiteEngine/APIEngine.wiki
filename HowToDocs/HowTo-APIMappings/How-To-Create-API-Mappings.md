@@ -50,6 +50,7 @@ For example, let's assume that your API Function retrieves response with only a 
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Mappings.png)
 
 Definitions of the fields entered for this How-To:
+
  a) **Sequence** - Allows a Source ID to map to more than one DB Field.
  b) **Successful Root Note** - Indicates if this is the outer processing (table) Node of the Function for Successful API Calls.
  c) **Source ID** - The Source ID of the mapping, should be unique for this function.

@@ -82,4 +82,4 @@ Definitions of the fields entered for this How-To:
 
 18. Find the below video for this process.
 
-    [![Watch the video](https://i.stack.imgur.com/Vp2cE.png)](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_TableDataVideo.mp4)
+    [![Watch the video](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_TableData.png)](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_TableDataVideo.mp4)

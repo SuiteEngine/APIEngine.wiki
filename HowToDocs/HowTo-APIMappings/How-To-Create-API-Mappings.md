@@ -71,4 +71,15 @@ Definitions of the fields entered for this How-To:
 
  j) **IsKeyField** - Indicates whether the field is (or one of) the PRIMARY keys to the Table No.
 
+14. In this case the response data is mapping to the `Table No.` 50110 i.e CustomUsers.
 
+15. The data buffer is having path structure of the response data, where the fields `id`, `name`, `username `and `email` are available under _\RESPONSE_ path structure.
+
+16. The API Engine take cares in creating the entries from the data buffer to the mapped table(s) and its fields under API Mappings.
+
+17. After executing the API Function, in this case, the response data is available under Table CustomUsers.
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_TableData.png)
+
+18. Find the below video for this process.
+
+(https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_TableDataVideo.mp4)

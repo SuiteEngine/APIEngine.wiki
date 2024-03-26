@@ -82,4 +82,4 @@ Definitions of the fields entered for this How-To:
 
 18. Find the below video for this process.
 
-    [Create table data using API Mappings](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_TableDataVideo.mp4)
+    [![Watch the video](https://i.stack.imgur.com/Vp2cE.png)](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_TableDataVideo.mp4)

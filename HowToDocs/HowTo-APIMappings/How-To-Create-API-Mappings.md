@@ -88,19 +88,16 @@ Definitions of the fields entered for this How-To:
 We already seen Simple Api Mapping where we are directly mapping Json response data with the Table and its fields. But some json response data may not contain simple key and value pair combination i.e "Key": "Value", ex: "id":"101". The Json response data may contain object type keys, means a key in the json response data may contain an object type of value.
 
 The below is a sample json response data with object type key.
+ 
+    {
 
-`{
+     "id": 1,
 
-    "id": 1,
+     "name": "John Doe",
 
-    "name": "John Doe",
+      "address":
+     {
 
-    "username": "johndoe",
-
-    "email": "johndoe@example.com",
-
-   "address":
-   {
         "street": "123 Main St",
 
         "city": "San Francisco",
@@ -109,6 +106,11 @@ The below is a sample json response data with object type key.
 
         "zipcode": "94111"
 
+     }
+
+     "username": "johndoe",
+
+     "email": "johndoe@example.com",
     }
 
-}`
+In the above json data the key `"address"` is a type of object, where it is holding a set of key and value pair of entries inside that.

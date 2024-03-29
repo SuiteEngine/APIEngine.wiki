@@ -99,7 +99,7 @@ The below is a sample json response data with object type key.
 
     "email": "johndoe@example.com",
 
-   ** "address"**:
+   "address":
    {
 
         "street": "123 Main St",

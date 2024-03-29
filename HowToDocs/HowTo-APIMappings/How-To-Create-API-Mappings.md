@@ -83,3 +83,33 @@ Definitions of the fields entered for this How-To:
 18. Find the below video for this process.
 
     [![Watch the video](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_TableData.png)](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_TableDataVideo.mp4)
+
+## API Mapping - Mapping Json Response having object type key
+We already seen Simple Api Mapping where we are directly mapping Json response data with the Table and its fields. But some json response data may not contain simple key and value pair combination i.e "Key": "Value", ex: "id":"101". The Json response data may contain object type keys, means a key in the json response data may contain an object type of value.
+
+The below is a sample json response data with object type key.
+
+{
+
+    `"id": 1,`
+
+    `"name": "John Doe",`
+
+    `"username": "johndoe",`
+
+    `"email": "johndoe@example.com",`
+
+    `**"address":** `
+   `{`
+
+        `"street": "123 Main St",`
+
+        `"city": "San Francisco",`
+
+        `"state": "CA",`
+
+        `"zipcode": "94111"`
+
+    `}`
+
+`}`

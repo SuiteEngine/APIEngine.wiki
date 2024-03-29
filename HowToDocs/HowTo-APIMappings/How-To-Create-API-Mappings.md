@@ -101,7 +101,6 @@ The below is a sample json response data with object type key.
 
    "address":
    {
-
         "street": "123 Main St",
 
         "city": "San Francisco",

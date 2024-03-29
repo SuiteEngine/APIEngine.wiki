@@ -89,27 +89,27 @@ We already seen Simple Api Mapping where we are directly mapping Json response d
 
 The below is a sample json response data with object type key.
 
-{
+`{
 
-    `"id": 1,`
+    "id": 1,
 
-    `"name": "John Doe",`
+    "name": "John Doe",
 
-    `"username": "johndoe",`
+    "username": "johndoe",
 
-    `"email": "johndoe@example.com",`
+    "email": "johndoe@example.com",
 
-    `**"address":** `
-   `{`
+    **"address":**
+   {
 
-        `"street": "123 Main St",`
+        "street": "123 Main St",
 
-        `"city": "San Francisco",`
+        "city": "San Francisco",
 
-        `"state": "CA",`
+        "state": "CA",
 
-        `"zipcode": "94111"`
+        "zipcode": "94111"
 
-    `}`
+    }
 
-`}`
+}`

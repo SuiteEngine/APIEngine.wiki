@@ -127,3 +127,5 @@ Once executing the api function the address object fields will map to the respec
 
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_ObjectDataPage.png)
 
+
+## API Mapping - Mapping Json Response having array type key with values

@@ -122,3 +122,8 @@ The below screen shows how to map the `"address"` object fields to a table and i
 In the above mapping `"address"` object is the part of the root `RESPONSEOBJECT` and `"street"`,`"city"`,`"state"` and `"zipcode"` are part of the `"address"` object.
 
 So that the `"Parent Source ID"` column value for `"street"`,`"city"`,`"state"` and `"zipcode"` fields is same i.e `"/RESPONSEOBJECT/address"`.
+
+Once executing the api function the address object fields will map to the respective mapping fields defined the API Mappings.
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_ObjectDataPage.png)
+

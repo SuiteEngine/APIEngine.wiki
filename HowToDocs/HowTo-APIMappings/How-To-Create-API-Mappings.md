@@ -122,3 +122,21 @@ The below screen shows how to map the `"address"` object fields to a table and i
 In the above mapping `"address"` object is the part of the root `RESPONSEOBJECT` and `"street"`,`"city"`,`"state"` and `"zipcode"` are part of the `"address"` object.
 
 So that the `"Parent Source ID"` column value for `"street"`,`"city"`,`"state"` and `"zipcode"` fields is same i.e `"/RESPONSEOBJECT/address"`.
+
+Once executing the api function the address object fields will map to the respective mapping fields defined the API Mappings.
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_ObjectDataPage.png)
+
+
+## API Mapping - Mapping Json Response having multiple objects inside an array
+Sometimes we may get a Json response data which is an array response, and it is holding multiple objects inside that array.
+
+Find the below screen for this type of Json response data.
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_ArrayWithMultipleObjects.png)
+
+If you notice above Api response, the response data is started with an array and inside that array, it is having multiple objects, and each object is having its own key and value pair of information inside. In this example it is holding multiple users lists.
+
+Create a new api function and add api mappings for that api function. The below is the reference mapping screen for this.
+
+

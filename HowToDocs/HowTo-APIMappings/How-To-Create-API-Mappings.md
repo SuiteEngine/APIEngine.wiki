@@ -128,9 +128,6 @@ Once executing the api function the address object fields will map to the respec
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_ObjectDataPage.png)
 
 
-## API Mapping - Mapping Json Response having array type key with values
-Coming Soon!
-
 ## API Mapping - Mapping Json Response having multiple objects inside an array
 Sometimes we may get a Json response data which is an array response, and it is holding multiple objects inside that array.
 
@@ -138,7 +135,8 @@ Find the below screen for this type of Json response data.
 
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_ArrayWithMultipleObjects.png)
 
-If you notice above Api response, the response data is started with an array and inside the array, it is having multiple objects, and each object is having its own key and value pair of information inside. In this example it is holding multiple users list.
+If you notice above Api response, the response data is started with an array and inside that array, it is having multiple objects, and each object is having its own key and value pair of information inside. In this example it is holding multiple users lists.
 
-Create a new api function and add api mappings for this.
+Create a new api function and add api mappings for that api function. The below is the reference mapping screen for this.
+
 

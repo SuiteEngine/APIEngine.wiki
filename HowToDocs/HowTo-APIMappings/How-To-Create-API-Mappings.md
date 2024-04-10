@@ -139,4 +139,15 @@ If you notice above Api response, the response data is started with an array and
 
 Create a new api function and add api mappings for that api function. The below is the reference mapping screen for this.
 
+**API Function:**
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Function_All.png)
 
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Function_All2.png)
+
+**API Mapping:**
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Mapping_All.png)
+
+**Result:**
+After executing the above api function, the API Engine sends a request to the endpoint, retrieves the data, stores the data in the data buffer and finally maps the data buffer data with the mappings defined.
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Mapping_Result.png)

@@ -153,7 +153,7 @@ After executing the above api function, the API Engine sends a request to the en
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_API_Mapping_Result.png)
 
 ## API Mapping - Mapping Json Response having multiple objects inside an array (assume array is a key in the Json Response and it holds multiple objects as values of that array)
-Here is another kind of Json response data we may receive, where we have a key, which is an array, and it is holding single or multiple objects inside that array element. The below is the example for this type of json response data (https://[freetestapi.com/api/v1/airlines/1](https://freetestapi.com/api/v1/airlines/1)).
+Here is another kind of Json response data we may receive, where we have a key, which is an array, and it is holding single or multiple objects inside that array element. The below is the example for this type of json response data (https://freetestapi.com/api/v1/airlines/1).
 
  
     {

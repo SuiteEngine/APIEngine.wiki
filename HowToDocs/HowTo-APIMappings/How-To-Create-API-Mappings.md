@@ -156,10 +156,9 @@ After executing the above api function, the API Engine sends a request to the en
 Here is another kind of Json response data we may receive, where we have a key, which is an array, and it is holding single or multiple objects inside that array element. The below is the example for this type of json response data.
 
  
-  
-   {
+    {
 
-    "id": 1,
+     "id": 1,
     "name": "Lufthansa",
     "code": "LH",
     "country": "Germany",

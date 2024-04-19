@@ -181,4 +181,4 @@ Here is another kind of Json response data we may receive, where we have a key, 
      ]
     }
 
-
+In the above api response it is having `destinations` as a key and it is an array, and it is holding multiple destinations as objects inside.

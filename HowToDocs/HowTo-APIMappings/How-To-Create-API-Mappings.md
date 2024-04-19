@@ -155,7 +155,7 @@ After executing the above api function, the API Engine sends a request to the en
 ## API Mapping - Mapping Json Response having multiple objects inside an array (assume array is a key in the Json Response and it holds multiple objects as values of that array)
 Here is another kind of Json response data we may receive, where we have a key, which is an array, and it is holding single or multiple objects inside that array element. The below is the example for this type of json response data (Reference: https://freetestapi.com/api/v1/airlines/1).
 
-### **Scenario 1:**
+### **Scenario 1**
 
  
     {
@@ -214,7 +214,7 @@ Create list pages for airlines and its pages to view the results. After executin
 
 In the above example where you are able to retrieve a Single airline and its destination details. Now, we can see how to retrieve a list of airlines and its destinations.(Reference: https://freetestapi.com/api/v1/airlines).
 
-### **Scenario 2:**
+### **Scenario 2**
 
      [
       {
@@ -281,7 +281,7 @@ Execute the above api function and you can get all the Airline details and their
 
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_AllAirlineDestinations.png)
 
-### Conclusion:
+### Conclusion
 These all are the different scenarios of API Mappings, all the steps and examples explained above will help you in defining your own as per your business needs.
 
-I hope this helps you and solve your business needs, Thank You So Much. Good Luck. :smiley:
+I hope this helps you and solve your business needs, **Thank You So Much** and **Good Luck**. :smiley:

@@ -128,7 +128,7 @@ Once executing the api function the address object fields will map to the respec
    ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_ObjectDataPage.png)
 
 
-## API Mapping - Mapping Json Response having multiple objects inside an array (List Data)
+## API Mapping - Mapping Json Response having multiple objects inside an array (List of objects inside an array)
 Sometimes we may get a Json response data which is an array response, and it is holding multiple objects inside that array.
 
 Find the below screen for this type of Json response data.
@@ -182,3 +182,98 @@ Here is another kind of Json response data we may receive, where we have a key, 
     }
 
 In the above api response it is having `destinations` as a key and it is an array, and it is holding multiple destinations as objects inside.
+
+As per the response, it is having multiple destinations for an airline. So, it required two tables, one is having airlines details, and the other table is having its destinations details. The below are the table structures.
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_AirlinesTable.png)
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_AirlinesDestinations.png)
+
+Create an API Function to retrieve a particular airline and its destinations as below.
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_GetSingelAirlines.png)
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_GetSingelAirlines1.png)
+
+Define API Mappings for the above API Function as shown below.
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_SingleAirlinesMapping.png)
+
+Execute the api function, which retrieve a single airline detail and its destinations.
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_SingleAIrlinesExecute.png)
+
+Create list pages for airlines and its pages to view the results. After executing the above function, you can see it's result as shown below.
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_AirlinesList.png)
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_AirlinesDestinationsList.png)
+
+
+In the above example where you are able to retrieve a Single airline and its destination details. Now, we can see how to retrieve a list of airlines and its destinations.(Reference: https://freetestapi.com/api/v1/airlines).
+
+   [
+    {
+    "id": 1,
+    "name": "Lufthansa",
+    "code": "LH",
+    "country": "Germany",
+    "founded": "1953",
+    "fleet_size": "300+",
+    "headquarters": "Cologne, Germany",
+    "website": "https://www.lufthansa.com/",
+    "destinations": [
+        {
+            "name": "New York",
+            "code": "JFK"
+        },
+        {
+            "name": "London",
+            "code": "LHR"
+        },
+        {
+            "name": "Paris",
+            "code": "CDG"
+        }
+     ]
+    },
+    {
+    "id": 2,
+    "name": "Emirates",
+    "code": "EK",
+    "country": "United Arab Emirates",
+    "founded": "1985",
+    "fleet_size": "250+",
+    "headquarters": "Dubai, UAE",
+    "website": "https://www.emirates.com/",
+    "destinations": [
+        {
+            "name": "Dubai",
+            "code": "DXB"
+        },
+        {
+            "name": "New York",
+            "code": "JFK"
+        },
+        {
+            "name": "London",
+            "code": "LHR"
+        }
+     ]
+    }
+   ]
+
+Create an API Function for this as shown below.
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_GetAllAirlines.png)
+
+Define API Mappings for the above api function as shown below.
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_AllAirlinesMapping.png)
+
+Execute the above api function and you can get all the Airline details and their destinations as shown below.
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_AllAirlines.png)
+
+   ![image](https://github.com/SuiteEngine/APIEngine/wiki/HowToDocs/HowTo-APIMappings/HowTo-APIMappings-Assets/API_Mapping_AllAirlineDestinations.png)
+

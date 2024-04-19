@@ -216,13 +216,9 @@ In the above example where you are able to retrieve a Single airline and its des
 **Scenario 2:**
 
      [
-
-     {
-
-      "id": 1,
-
-      "name": "Lufthansa",
-
+      {
+       "id": 1,
+       "name": "Lufthansa",
     "code": "LH",
     "country": "Germany",
     "founded": "1953",

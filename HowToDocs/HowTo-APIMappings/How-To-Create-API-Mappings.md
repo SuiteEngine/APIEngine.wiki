@@ -154,6 +154,7 @@ After executing the above api function, the API Engine sends a request to the en
 
 ## API Mapping - Mapping Json Response having multiple objects inside an array (assume array is a key in the Json Response and it holds multiple objects as values of that array)
 Here is another kind of Json response data we may receive, where we have a key, which is an array, and it is holding single or multiple objects inside that array element. The below is the example for this type of json response data (Reference: https://freetestapi.com/api/v1/airlines/1).
+
 **Scenario 1:**
 
  
@@ -219,13 +220,13 @@ In the above example where you are able to retrieve a Single airline and its des
       {
        "id": 1,
        "name": "Lufthansa",
-    "code": "LH",
-    "country": "Germany",
-    "founded": "1953",
-    "fleet_size": "300+",
-    "headquarters": "Cologne, Germany",
-    "website": "https://www.lufthansa.com/",
-    "destinations": [
+       "code": "LH",
+       "country": "Germany",
+       "founded": "1953",
+       "fleet_size": "300+",
+       "headquarters": "Cologne, Germany",
+       "website": "https://www.lufthansa.com/",
+       "destinations": [
         {
             "name": "New York",
             "code": "JFK"
@@ -238,18 +239,18 @@ In the above example where you are able to retrieve a Single airline and its des
             "name": "Paris",
             "code": "CDG"
         }
-     ]
-    },
-    {
-    "id": 2,
-    "name": "Emirates",
-    "code": "EK",
-    "country": "United Arab Emirates",
-    "founded": "1985",
-    "fleet_size": "250+",
-    "headquarters": "Dubai, UAE",
-    "website": "https://www.emirates.com/",
-    "destinations": [
+      ]
+     },
+     {
+      "id": 2,
+      "name": "Emirates",
+      "code": "EK",
+      "country": "United Arab Emirates",
+      "founded": "1985",
+      "fleet_size": "250+",
+      "headquarters": "Dubai, UAE",
+      "website": "https://www.emirates.com/",
+      "destinations": [
         {
             "name": "Dubai",
             "code": "DXB"
@@ -262,9 +263,9 @@ In the above example where you are able to retrieve a Single airline and its des
             "name": "London",
             "code": "LHR"
         }
-     ]
-    }
-   ]
+      ]
+     }
+    ]
 
 Create an API Function for this as shown below.
 

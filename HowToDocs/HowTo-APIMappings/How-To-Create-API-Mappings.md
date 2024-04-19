@@ -212,9 +212,10 @@ Create list pages for airlines and its pages to view the results. After executin
 
 
 In the above example where you are able to retrieve a Single airline and its destination details. Now, we can see how to retrieve a list of airlines and its destinations.(Reference: https://freetestapi.com/api/v1/airlines).
+
 **Scenario 2:**
 
-   [
+     [
 
      {
 

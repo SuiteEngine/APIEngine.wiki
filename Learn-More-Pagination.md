@@ -16,16 +16,33 @@ There are two approaches to fetching paginated data:
 ### Option 1: Using Mappings
 If the next link data is included in the response body, it can be extracted and mapped directly to the Next Link field in the API Message. This is the simplest approach, as it does not require any additional development effort.
 
-### Steps:
-Open the API Set record.
-Navigate to the API Mapping for the relevant API Call.
-Locate the field in the response body that contains the pagination link.
-Map this field to the Next Link field on the API Message.
-Note: This option may not always work, as some APIs structure pagination differently. If mapping alone does not correctly populate the Next Link field, use Option 2.
+**Steps:**
+1. Open the API Set record.
+2. Navigate to the API Mapping for the relevant API Call.
+3. Locate the field in the response body that contains the pagination link.
+4. Map this field to the Next Link field on the API Message.
+_Note: This option may not always work, as some APIs structure pagination differently. If mapping alone does not correctly populate the Next Link field, use Option 2._
+[Example](https://github.com/SuiteEngine/APIEngine/wiki/Learn-More-Pagination/_edit#option-1-example-get-orders)
 
-### Example Get Orders
+### Option 2: Implementing the "Get Next Link" Interface
+If direct mapping is not sufficient, you can implement the GetNextToken interface to dynamically extract the next link from the API response. This requires extending the "SENAPIRespNxtTokenProcessing" enumeration and providing custom logic.
+
+**Steps:**
+1. Extend the "SENAPIRespNxtTokenProcessing" enumeration.
+1. Implement the GetNextToken procedure.
+    * This procedure receives the API Message and the API Response Message as parameters.
+    * It should extract the next link from the response and return it as a string.
+1. Assign your new enumeration value to the Next Link Processing Method in the API Function record.
+
+
+***
+
+
+
+### Option 1 Example (Get Orders)
 In this example, the API response includes a next field containing the URL that should be used for the subsequent request:
-`{
+```json
+{
   "count": 5,
   "next": "https://sample.com/orders/ca374345-1279-40d0-8a2b-eab6b826be0e/?limit=1&offset=1",
   "previous": null,
@@ -35,7 +52,8 @@ In this example, the API response includes a next field containing the URL that 
       "name": "John"
     }
   ]
-}`
+}
+```
 
 #### Mapping Configuration
 To correctly capture and use the next link, follow these steps:
@@ -88,13 +106,3 @@ Since paginated requests may require modifying the request URL dynamically, foll
 2. When prompted with a pop-up asking "Do you want to execute the next API call?", select Yes.
 3. The system will process both API calls (GET_ORDERS and GET_ORDERS_NEXT), retrieving all paginated data.
 
-
-### Option 2: Implementing the "Get Next Link" Interface
-If direct mapping is not sufficient, you can implement the GetNextToken interface to dynamically extract the next link from the API response. This requires extending the "SENAPIRespNxtTokenProcessing" enumeration and providing custom logic.
-
-### Steps:
-Extend the "SENAPIRespNxtTokenProcessing" enumeration.
-Implement the GetNextToken procedure.
-This procedure receives the API Message and the API Response Message as parameters.
-It should extract the next link from the response and return it as a string.
-Assign your new enumeration value to the Next Link Processing Method in the API Function record.

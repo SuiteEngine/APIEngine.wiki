@@ -69,6 +69,7 @@ To correctly capture and use the next link, follow these steps:
     * Assign the Field Number to 210 (Next Token Link).
 
      This mapping ensures that the next URL is stored in the Next Token Link field, which will be used to execute the next API call.
+![image](https://github.com/user-attachments/assets/1965d147-8498-4df6-b007-edafefb18572)
 
 1. Map the Orders Data
     * The orders array should be mapped as a Record Node.
@@ -84,6 +85,8 @@ Now, we need to define an API function to handle the next API call.
     * Set the Next Function Code to GET_ORDERS_NEXT.
     * Also, set the Next Function Code for GET_ORDERS_NEXT to itself.
     This ensures that if the API returns another next link, it continues fetching additional pages.
+![image](https://github.com/user-attachments/assets/b850afcd-2077-483f-bcb3-da2b40b455c5)
+
 
 1. Reusing the Mapping
    * If the response schema for paginated calls is identical to the original request, you can reuse the mappings.
@@ -96,10 +99,11 @@ Since paginated requests may require modifying the request URL dynamically, foll
 1. Select the GET_ORDERS_NEXT function.
 1. From the action bar, go to Request > URL Overrides.
 1. Configure the URL Override:
-   * Name: URLOVERRIDE
+   * Name: Url
    * Value Processing Type: Parameter Record
    * Value Table No: 70338454 (API Message)
    * Value Field No: 220 (Token Link)
+![image](https://github.com/user-attachments/assets/b14b67f4-09fb-483e-a97d-d70004af3a38)
 
 #### Testing the Pagination
 1. Manually execute the GET_ORDERS function.

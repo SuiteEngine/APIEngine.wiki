@@ -10,7 +10,7 @@ The API Engine will automatically execute the Next Function Code (as defined in 
 
 There are two approaches to fetching paginated data:
 1. [Using Mappings](https://github.com/SuiteEngine/APIEngine/wiki/Learn-More-Pagination####Option-1:-Using-Mappings) 
-2. [Implementing the "Get Next Link" Interface](https://github.com/SuiteEngine/APIEngine/wiki/Learn-More-Pagination###Option-2:-Implementing-the-"Get Next-Link"-Interface) 
+2. [Implementing the "Get Next Link" Interface](https://github.com/SuiteEngine/APIEngine/wiki/Learn-More-Pagination###Option-2:-Implementing-the-Get Next-Link-Interface) 
 
 
 ### Option 1: Using Mappings

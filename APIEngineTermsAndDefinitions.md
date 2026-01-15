@@ -31,6 +31,7 @@ API Variables are records that are used to construct an API Request for an [API 
 - URL Path - Variables that construct the API Call URL Endpoints Variable Path. (versus the fixed path that can be specified directly on the [API Function](https://github.com/SuiteEngine/APIEngine/wiki/APIEngineTermsAndDefinitions#api-function).
 - URL Parameter  - Variables that construct the API Call Endpoints Query Parms or Tags.
 - Header  - Variables that construct the API Request Headers.
+- Content Header - Variables that construct the API Request Content Headers. Content Headers are headers that are applied to the HTTP request body/content (such as `Content-Type`, `Content-Disposition`, `Content-Language`) rather than the general request headers. See [How to Create a Content Header API Variable](https://github.com/SuiteEngine/APIEngine/wiki/How-To-Create-ContentHeader-API-Variable) for more details.
 - Body - Variables that construct the API Request Body.
 
 [Learn More](https://github.com/SuiteEngine/APIEngine/wiki/LearnMore-APIVariable)
@@ -41,6 +42,12 @@ API Variables are records that are used to construct an API Request for an [API 
 API Mappings are records that are used to process an API Responses for an API Function.  API Mappings make it possible to marshall the response body to records in Business Central.  With API Mappings it is possible to insert new records or update existing records.
 
 :Construction: Learn More
+
+# Multi-Table Response Mapping
+
+Multi-Table Response Mapping is an advanced capability (available in API Engine v1.17+) that allows a single element in an API response to create records in multiple Business Central tables simultaneously. This is accomplished using the **Parent Sequence** field on API Mapping records, which explicitly links child mappings to their intended parent RecordNode. This feature enables complex scenarios like mapping product data to both the Item table and custom extension tables, or creating related records across multiple tables from the same API response element without requiring custom code or multiple API calls.
+
+[Learn More](https://github.com/SuiteEngine/APIEngine/wiki/LearnMore-MultiTableMapping)
 
 # API Message
 
